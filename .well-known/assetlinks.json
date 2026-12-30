@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ramazan280801_lab.twa",
+        "sha256_cert_fingerprints": ["DB:93:4B:0D:50:4B:E7:03:7B:AD:3B:54:84:2C:68:9D:B9:4F:B0:F0:29:E6:EC:3C:AF:C9:F4:89:FE:6D:30:60"]
+      }
+    }]
